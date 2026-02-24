@@ -12,5 +12,6 @@ public class TutorialMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Hello Fabric world!");
+		LOGGER.warn("This is a warning!");
 	}
 }
